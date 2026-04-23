@@ -1,4 +1,4 @@
-# Flutterflow Firebase Notification
+# Flutterflow Firebase Notification for Woocommerce
 
 WordPress plugin for:
 - saving FlutterFlow app device tokens to user profile,
